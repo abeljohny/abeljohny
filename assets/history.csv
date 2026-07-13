@@ -914,3 +914,6 @@ date,haiku,generator,rating_by_llama4_17b,rating_by_llama3_70b,rating_by_gemma2_
 2026-07-12,Silken fog ascends<br>Moonbeams dance upon the waves<br>Ocean's gentle hush,Llama 4 Scout,4,5,5,4.67,0.5774,TRUE
 2026-07-12,Snowflakes gently land  <br>Blanketing the winter scene  <br>Frosty morning calm,Llama 3.3,3,4,4,3.67,0.5774,FALSE
 2026-07-12,Fragrant smoke ascends<br><br>Morning's warmth on wooden deck<br><br>Summer's gentle kiss,Llama 3.1,5,5,2,4.0,1.7321,FALSE
+2026-07-13,Softly glows the banyan<br>Ancient roots in mystic air<br>Wisdom's gentle shade,Llama 4 Scout,5,5,5,5.0,0.0,TRUE
+2026-07-13,Snowflakes gently fall <br><br>Blanketing the landscape white <br><br>Winter's peaceful hush,Llama 3.3,5,4,4,4.33,0.5774,FALSE
+2026-07-13,"Softly blooms the wisteria <br>Petals unfolding, scented balm <br>Summer's gentle kiss",Llama 3.1,5,5,5,5.0,0.0,FALSE
