@@ -12,15 +12,15 @@
       "technical_name": "openai/gpt-oss-120b",
       "csv_name": "gpt_oss_120b"
     },
-    "llama3-70b": {
-      "display_name": "Llama 3.3",
-      "technical_name": "llama-3.3-70b-versatile",
-      "csv_name": "llama3_70b"
+    "whisper": {
+      "display_name": "Whisper",
+      "technical_name": "whisper-large-v3",
+      "csv_name": "whisper"
     },
-    "llama3-8b": {
-      "display_name": "Llama 3.1",
-      "technical_name": "llama-3.1-8b-instant",
-      "csv_name": "llama3_8b"
+    "gptoss-20b": {
+      "display_name": "GPT OSS 20B",
+      "technical_name": "openai/gpt-oss-20b",
+      "csv_name": "gpt_oss_20b"
     }
   },
   "prompts": {
