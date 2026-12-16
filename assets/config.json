@@ -12,15 +12,15 @@
       "technical_name": "openai/gpt-oss-120b",
       "csv_name": "gpt_oss_120b"
     },
-    "whisper": {
-      "display_name": "Whisper",
-      "technical_name": "whisper-large-v3",
-      "csv_name": "whisper"
-    },
     "gptoss-20b": {
       "display_name": "GPT OSS 20B",
       "technical_name": "openai/gpt-oss-20b",
       "csv_name": "gpt_oss_20b"
+    },
+    "gptoss-20b-1": {
+      "display_name": "GPT OSS 20B-1",
+      "technical_name": "openai/gpt-oss-20b",
+      "csv_name": "gpt_oss_20b-1"
     }
   },
   "prompts": {
