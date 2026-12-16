@@ -7,10 +7,10 @@
     "font": "assets/font.ttc"
   },
   "models": {
-    "llama4-17b": {
-      "display_name": "Llama 4",
-      "technical_name": "llama4:latest",
-      "csv_name": "llama4"
+    "gptoss-120b": {
+      "display_name": "GPT OSS 120B",
+      "technical_name": "openai/gpt-oss-120b",
+      "csv_name": "gpt_oss_120b"
     },
     "llama3-70b": {
       "display_name": "Llama 3.3",
