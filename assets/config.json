@@ -8,9 +8,9 @@
   },
   "models": {
     "llama4-17b": {
-      "display_name": "Llama 4 Scout",
-      "technical_name": "meta-llama/llama-4-scout-17b-16e-instruct",
-      "csv_name": "llama4_17b"
+      "display_name": "Llama 4",
+      "technical_name": "llama4:latest",
+      "csv_name": "llama4"
     },
     "llama3-70b": {
       "display_name": "Llama 3.3",
