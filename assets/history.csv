@@ -929,3 +929,6 @@ date,haiku,generator,rating_by_llama4_17b,rating_by_llama3_70b,rating_by_gemma2_
 2026-12-16,Rain taps the tin roof<br>Puddles hold soft lantern glow<br>Shadows fold to hush,GPT OSS 120B,4,5,5,4.67,0.5774,TRUE
 2026-12-16,"Rain taps on tin roof<br>City hum fades, clouds drift soft<br>Leaves stir, dawn arrives",GPT OSS 20B,3,4,5,4.0,1.0,FALSE
 2026-12-16,,GPT OSS 20B-1,1,1,1,1.0,0.0,FALSE
+2026-12-17,Dusty books inhale<br>Pages whisper ancient sighs<br>Quiet minds take flight,GPT OSS 120B,5,5,5,5.0,0.0,TRUE
+2026-12-17,"Morning dew clings tight<br>Spiderwebs glisten, silver<br>Sunrise breathes anew",GPT OSS 20B,5,5,5,5.0,0.0,FALSE
+2026-12-17,,GPT OSS 20B-1,1,1,1,1.0,0.0,FALSE
