@@ -944,3 +944,6 @@ date,haiku,generator,rating_by_llama4_17b,rating_by_llama3_70b,rating_by_gemma2_
 2026-12-21,"Rain drums on glass panes<br>City wakes in amber hush<br>Coffee steams, thoughts rise",GPT OSS 120B,5,5,4,4.67,0.5774,TRUE
 2026-12-21,,GPT OSS 20B,1,1,1,1.0,0.0,FALSE
 2026-12-21,,GPT OSS 20B-1,1,1,1,1.0,0.0,FALSE
+2026-12-24,Paper crane ascends<br>Silent winds trace folded wings<br>Dreams drift on inked sky,GPT OSS 120B,4,4,5,4.33,0.5774,TRUE
+2026-12-24,Midday sun spills light<br>On cobblestones humming with trade<br>Echoes drift away,GPT OSS 20B,3,3,3,3.0,0.0,FALSE
+2026-12-24,,GPT OSS 20B-1,1,1,1,1.0,0.0,FALSE
