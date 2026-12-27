@@ -953,3 +953,6 @@ date,haiku,generator,rating_by_llama4_17b,rating_by_llama3_70b,rating_by_gemma2_
 2026-12-26,Painted horses stand<br>Dust swirls where laughter once rang<br>Night cradles their dreams,GPT OSS 120B,4,4,4,4.0,0.0,TRUE
 2026-12-26,Lonely candle burns<br>Amber flame twirls on still walls<br>Silence holds the glow,GPT OSS 20B,5,3,4,4.0,1.0,FALSE
 2026-12-26,,GPT OSS 20B-1,1,1,1,1.0,0.0,FALSE
+2026-12-27,"Ink stains the white keys<br>Rhythmic clicks echo midnight<br>Stories linger, mute",GPT OSS 120B,4,5,4,4.33,0.5774,FALSE
+2026-12-27,Steam curls bright in dusk<br>Tracks hum beneath the sky soft night<br>Lights fade to gray deep,GPT OSS 20B,2,2,2,2.0,0.0,FALSE
+2026-12-27,"Neon rivers glow<br>Under midnight sky, birds glide<br>Echoes fade, night sighs",GPT OSS 20B-1,5,5,4,4.67,0.5774,TRUE
