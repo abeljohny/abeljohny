@@ -968,3 +968,6 @@ date,haiku,generator,rating_by_llama4_17b,rating_by_llama3_70b,rating_by_gemma2_
 2026-12-31,Dusty shelves inhale<br>Pages turn like whispered winds<br>Quiet minds take flight,GPT OSS 120B,4,3,4,3.67,0.5774,FALSE
 2026-12-31,,GPT OSS 20B,1,1,1,1.0,0.0,FALSE
 2026-12-31,Soft strings hum alone<br>Echoes drift through dusty night<br>Silence bows to sound,GPT OSS 20B-1,5,4,5,4.67,0.5774,TRUE
+2027-01-01,Neon vines entwine<br>Circuit hums beneath night sky<br>Stars pulse through bright glass,GPT OSS 120B,5,5,4,4.67,0.5774,TRUE
+2027-01-01,Dust settles on the floor<br>The old piano waits in hush<br>Notes will rise like steam,GPT OSS 20B,3,3,2,2.67,0.5774,FALSE
+2027-01-01,"Dust swirls across dunes<br>Sunrise paints the soft sand gold<br>Footsteps echo, hushed",GPT OSS 20B-1,4,5,4,4.33,0.5774,FALSE
